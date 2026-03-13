@@ -1,0 +1,95 @@
+<!-- Questao 9 -->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar ou esconder texto
+</title>
+</head>
+<body>
+    
+<p> <span id="texto">Texto . . .</span></p>
+
+<button onclick="efeito()">Mostrar/Esconder</button>
+
+<script>
+    function efeito(){
+        let text = document.getElementById("texto");
+        
+if(texto.style.display === "none"){
+    texto.style.display = "block"
+}
+else{
+texto.style.display = "none";
+}
+    }
+</script>
+
+
+</body>
+</html> -->
+
+<!-- -------------------------------------------------------------------------- -->
+
+<!-- Questao 10 -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora simples</title>
+  </head>
+  <body>
+    <input type="number" id="num1" placeholder="Numero 1" />
+
+    <input type="number" id="num2" placeholder="Numero 2" />
+
+    <p><span id="result">Resultado: </span></p>
+
+    <button onclick="somar()">Somar</button>
+    <button onclick="sub()">Subtração</button>
+    <button onclick="mult()">Multiplicação</button>
+    <button onclick="div()">Divisão</button>
+
+    <script>
+      function pegarValores() {
+        let n1 = Number(document.getElementById("num1").value);
+
+        let n2 = Number(document.getElementById("num2").value);
+
+        return { n1, n2 };
+      }
+
+      function somar() {
+        let { n1, n2 } = pegarValores();
+        let somar = n1 + n2;
+        resultado(somar);
+      }
+
+      function sub() {
+        let { n1, n2 } = pegarValores();
+        let sub = n1 - n2;
+        resultado(sub);
+      }
+
+      function mult() {
+        let { n1, n2 } = pegarValores();
+        let mult = n1 * n2;
+        resultado(mult);
+      }
+
+      function div() {
+        let { n1, n2 } = pegarValores();
+        let div = n1 / n2;
+        resultado(div);
+      }
+
+      function resultado(valor){
+        document.getElementById("result").innerText = "Resultado: " + valor;
+      }
+    </script>
+  </body>
+</html> -->

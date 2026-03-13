@@ -1,0 +1,69 @@
+<!-- Questao 5 -->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alterar cor do texto</title>
+  </head>
+  <body>
+    <h1 id="text">Texto . . .</h1>
+
+    <button onclick="red()">Vermelho</button>
+    <button onclick="blue()">Azul</button>
+
+    <script>
+      function red() {
+        document.getElementById("text").style.color = "red";
+      }
+
+      function blue(){
+        document.getElementById("text").style.color = "blue";
+      }
+    </script>
+  </body>
+</html> -->
+
+<!-- ---------------------------------------------------------------------------------- -->
+
+<!-- Questao 6 -->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiplicação de números</title>
+  </head>
+  <body>
+    <input type="number" id="num1" placeholder="Numero 1" />
+
+    <input type="number" id="num2" placeholder="Numero 2" />
+
+    <button onclick="multiplicar()">Multiplicar</button>
+
+    <p id="result"><span>Resultado da multiplicação: </span></p>
+
+    <script>
+        function pegarNumeros(){
+            let n1 = Number(document.getElementById("num1").value);
+
+            let n2 = Number(document.getElementById("num2").value);
+
+            return { n1, n2};
+        }
+
+        function multiplicar(){
+            let {n1, n2} = pegarNumeros(0)
+            let mult = n1 * n2;
+            resultadoMultiplicacao(mult)
+        }
+
+        function resultadoMultiplicacao(valor){
+            document.getElementById("result").textContent = "Resultado da multiplicação: " + valor;
+        }
+    </script>
+
+  </body>
+</html> -->
